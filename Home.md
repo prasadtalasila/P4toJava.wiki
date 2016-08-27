@@ -8,6 +8,6 @@ This is a support project for [Packet Analyzer project](https://github.com/prasa
 
 Once the application is supplied with these three files for a protocol, it will auto-generate the custom analyzer class, header class and entity class for that protocol. 
 
-If the application is provided with the ["root" directory path](https://github.com/prasadtalasila/PacketAnalyzer/tree/backend/src/main/java) for the Packet Analyzer project, and appropriate package name for a custom analyzer(e.g. in.ac.bits.protocolanalyzer.analyzer.link), it will also place the generated class files in appropriate directories. Hence the user of Packet Analyzer will only need to build and deploy the application and the new custom analyzers will be ready to use!!
+If the application is provided with the ["root" directory path](https://github.com/prasadtalasila/PacketAnalyzer/tree/master/src/main/java) for the BITS-Darshini project, and appropriate package name for a custom analyzer(e.g. in.ac.bits.protocolanalyzer.analyzer.link), it will also place the generated class files in appropriate directories. Hence the user of Packet Analyzer will only need to build and deploy the application and the new custom analyzers will be ready to use!!
 
 Auto-generation of Java source code is achieved by utilizing [JavaPoet](https://github.com/square/javapoet) library.
